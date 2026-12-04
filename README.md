@@ -1,4 +1,4 @@
-B2B Deal Red-Team & Weekly Forecast Prompts
+#B2B Deal Red-Team & Weekly Forecast Prompts
 
 Data-only, anti-sycophancy AI prompts for pressure-testing B2B Commit deals before weekly forecast calls.
 
