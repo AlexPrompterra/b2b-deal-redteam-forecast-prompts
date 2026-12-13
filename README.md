@@ -1,6 +1,6 @@
 # B2B Deal Red-Team & Weekly Forecast Prompts
 
-Data-only, anti-sycophancy AI prompts for pressure-testing B2B Commit deals before weekly forecast calls.
+Data-only, anti-sycophancy AI prompts for pressure-testing B2B Commit deals from a skeptical CFO, Procurement, and Legal lens before weekly forecast calls.
 
 Most LLM prompts mirror the optimism in CRM notes and call weak deals "promising". This framework forces an adversarial audit from a skeptical CFO, Procurement, and Legal lens using strict fact-vs-assumption rules.
 
