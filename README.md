@@ -1,4 +1,4 @@
-#B2B Deal Red-Team & Weekly Forecast Prompts
+# B2B Deal Red-Team & Weekly Forecast Prompts
 
 Data-only, anti-sycophancy AI prompts for pressure-testing B2B Commit deals before weekly forecast calls.
 
@@ -12,7 +12,11 @@ Run a quick deal triage locally in your browser (zero server upload, no login, 6
 - [https://tools.prompterrapacks.com](https://tools.prompterrapacks.com)
 
 ---
+## Synthetic Multi-Currency Sample Dataset
 
+Test the prompt below on [`sample_commit_deals_anonymized.csv`](./sample_commit_deals_anonymized.csv) — 6 anonymized B2B Commit deals with isolated `EUR`, `USD`, and `GBP` values covering all 4 audit verdicts (`VERIFIED`, `AT RISK`, `HOPECAST`, `NEEDS DATA`).
+
+---
 ## Open Sample Prompt: Skeptical CFO Commit Red-Team
 
 Compatible with ChatGPT, Claude, and Gemini. Always anonymize customer names first using a canonical code like `DEAL-001`.
